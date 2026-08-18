@@ -1,0 +1,21 @@
+.bloque {
+  width: 300px;
+  padding: 20px;
+  margin: 50px auto;
+  background-color: #3498db;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+body {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url("https://imgs.search.brave.com/q98_f5e41hJBFxIwOi4dAcxWdORvlbthMZhzGvhq2t0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/d2F0dHBhZC5jb20v/YzJlZTM5ODhmOGI3/NjAyNjA4MmMyN2Y5/N2ZkM2NiOTQzNDdk/M2FmYy82ODc0NzQ3/MDczM2EyZjJmNzMz/MzJlNjE2ZDYxN2E2/ZjZlNjE3NzczMmU2/MzZmNmQyZjc3NjE3/NDc0NzA2MTY0MmQ2/ZDY1NjQ2OTYxMmQ3/MzY1NzI3NjY5NjM2/NTJmNTM3NDZmNzI3/OTQ5NmQ2MTY3NjUy/ZjRhNzAyZDcxNTcz/MjcxNmQ0NjY3NmE3/ODM2NzczZDNkMmQz/MzM2MzYzOTMxMzUz/MDMyMzAyZTMxMzQz/OTY2MzIzODY2MzAz/MjM5NjI2NTM0Mzcz/MjYyMzEzNzM3MzEz/ODMzMzQzNTM3Mzgz/ODMxMmU2YTcwNjc_/cz1maXQmdz0xMjgw/Jmg9MTI4MA");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
